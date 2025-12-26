@@ -1,0 +1,64 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "projects": "Projekte",
+    "cv": "Lebenslauf"
+  },
+  "home": {
+    "title": "Florian Pütz",
+    "subtitle": "Architekturstudent",
+    "university": "RWTH Aachen",
+    "intro": "Willkommen auf meiner Portfolio-Website. Ich studiere Architektur an der RWTH Aachen und präsentiere hier meine Projekte und meinen beruflichen Werdegang."
+  },
+  "projects": {
+    "title": "Projekte",
+    "description": "Eine Auswahl meiner architektonischen Arbeiten und Studien.",
+    "comingSoon": "Projekte werden in Kürze hinzugefügt.",
+    "back": "Zurück",
+    "backToProjects": "Zurück zu den Projekten",
+    "notFound": "Projekt nicht gefunden",
+    "details": "Projektdetails",
+    "vita-tuebingen": {
+      "title": "ViTa Stationserweiterung Zentrum für Psychosomatik Universitätsklinikum Tübingen",
+      "description": "Erweiterung der Station des Zentrums für Psychosomatik am Universitätsklinikum Tübingen mit modernen Behandlungsräumen und Therapieflächen.",
+      "details": "Das Projekt umfasst die Erweiterung der bestehenden Stationsinfrastruktur mit zeitgemäßen Räumlichkeiten für Therapie und Behandlung. Die Architektur orientiert sich an den spezifischen Anforderungen psychosomatischer Behandlung und schafft eine heilungsfördernde Atmosphäre."
+    },
+    "berufsschule-rottenburg": {
+      "title": "Berufsschule Rottenburg",
+      "description": "Neubau der Berufsschule in Rottenburg mit modernen Unterrichtsräumen und Werkstätten für zeitgemäße berufliche Bildung.",
+      "details": "Der Entwurf verbindet funktionale Anforderungen einer modernen Berufsschule mit architektonischer Qualität. Großzügige Fensterflächen sorgen für natürliche Belichtung der Unterrichtsräume, während die klare Gebäudestruktur optimale Orientierung ermöglicht."
+    },
+    "wohnhaus-stuttgart": {
+      "title": "Wohnhaus Stuttgart",
+      "description": "Mehrfamilienhaus mit nachhaltiger Bauweise und gemeinschaftlichen Außenräumen im Stuttgarter Stadtgebiet.",
+      "details": "Das Projekt setzt auf nachhaltiges Bauen mit natürlichen Materialien und optimierter Energieeffizienz. Gemeinschaftlich nutzbare Außenräume fördern soziale Interaktion zwischen den Bewohnern und schaffen Lebensqualität im urbanen Kontext."
+    },
+    "kulturzentrum-aachen": {
+      "title": "Kulturzentrum Aachen",
+      "description": "Multifunktionales Kulturzentrum mit Veranstaltungssälen, Ausstellungsflächen und Begegnungsräumen.",
+      "details": "Der Entwurf schafft einen offenen, einladenden Ort für kulturelle Vielfalt. Flexible Raumkonzepte ermöglichen verschiedenste Nutzungsszenarien von Konzerten über Ausstellungen bis zu Workshops. Die Architektur verbindet sich mit dem städtischen Umfeld."
+    },
+    "bibliothek-karlsruhe": {
+      "title": "Stadtbibliothek Karlsruhe",
+      "description": "Moderne Stadtbibliothek als öffentlicher Lern- und Begegnungsort mit digitalen und analogen Medienangeboten.",
+      "details": "Das Konzept verbindet traditionelle Bibliotheksfunktionen mit zeitgemäßen Anforderungen an Lernräume und digitale Infrastruktur. Ruhige Lesebereiche und kollaborative Arbeitszonen schaffen ein vielfältiges Raumangebot für alle Nutzergruppen."
+    },
+    "museum-koeln": {
+      "title": "Museum für Zeitgenössische Kunst Köln",
+      "description": "Museumsbau für zeitgenössische Kunst mit flexiblen Ausstellungsräumen und Atelierbereich.",
+      "details": "Die Architektur des Museums setzt auf neutrale, wandelbare Ausstellungsräume, die den Kunstwerken Raum zur Entfaltung geben. Natürliches Licht wird gezielt für die Präsentation eingesetzt. Ein integrierter Atelierbereich ermöglicht Künstlerresidenzprogramme."
+    }
+  },
+  "cv": {
+    "title": "Lebenslauf",
+    "education": "Ausbildung",
+    "experience": "Erfahrung",
+    "skills": "Fähigkeiten",
+    "student": "Architekturstudent an der RWTH Aachen"
+  },
+  "footer": {
+    "rights": "Alle Rechte vorbehalten",
+    "navigation": "Navigation",
+    "connect": "Kontakt"
+  }
+}

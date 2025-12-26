@@ -1,0 +1,64 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "cv": "CV"
+  },
+  "home": {
+    "title": "Florian Pütz",
+    "subtitle": "Architecture Student",
+    "university": "RWTH Aachen University",
+    "intro": "Welcome to my portfolio website. I study architecture at RWTH Aachen University and showcase my projects and professional journey here."
+  },
+  "projects": {
+    "title": "Projects",
+    "description": "A selection of my architectural works and studies.",
+    "comingSoon": "Projects will be added soon.",
+    "back": "Back",
+    "backToProjects": "Back to Projects",
+    "notFound": "Project not found",
+    "details": "Project Details",
+    "vita-tuebingen": {
+      "title": "ViTa Ward Extension Center for Psychosomatic Medicine University Hospital Tübingen",
+      "description": "Extension of the ward at the Center for Psychosomatic Medicine at Tübingen University Hospital with modern treatment rooms and therapy areas.",
+      "details": "The project includes the expansion of the existing ward infrastructure with contemporary spaces for therapy and treatment. The architecture is oriented towards the specific requirements of psychosomatic treatment and creates a healing-promoting atmosphere."
+    },
+    "berufsschule-rottenburg": {
+      "title": "Vocational School Rottenburg",
+      "description": "New building of the vocational school in Rottenburg with modern classrooms and workshops for contemporary vocational education.",
+      "details": "The design combines the functional requirements of a modern vocational school with architectural quality. Generous window areas provide natural lighting for the classrooms, while the clear building structure enables optimal orientation."
+    },
+    "wohnhaus-stuttgart": {
+      "title": "Residential Building Stuttgart",
+      "description": "Multi-family house with sustainable construction methods and communal outdoor spaces in Stuttgart.",
+      "details": "The project focuses on sustainable building with natural materials and optimized energy efficiency. Communal outdoor areas promote social interaction among residents and create quality of life in an urban context."
+    },
+    "kulturzentrum-aachen": {
+      "title": "Cultural Center Aachen",
+      "description": "Multifunctional cultural center with event halls, exhibition spaces and meeting rooms.",
+      "details": "The design creates an open, inviting place for cultural diversity. Flexible room concepts enable various usage scenarios from concerts to exhibitions to workshops. The architecture connects with the urban environment."
+    },
+    "bibliothek-karlsruhe": {
+      "title": "City Library Karlsruhe",
+      "description": "Modern city library as a public learning and meeting place with digital and analog media offerings.",
+      "details": "The concept combines traditional library functions with contemporary requirements for learning spaces and digital infrastructure. Quiet reading areas and collaborative work zones create a diverse range of spaces for all user groups."
+    },
+    "museum-koeln": {
+      "title": "Museum of Contemporary Art Cologne",
+      "description": "Museum building for contemporary art with flexible exhibition spaces and studio area.",
+      "details": "The museum's architecture focuses on neutral, adaptable exhibition spaces that give the artworks room to unfold. Natural light is deliberately used for presentation. An integrated studio area enables artist residency programs."
+    }
+  },
+  "cv": {
+    "title": "Curriculum Vitae",
+    "education": "Education",
+    "experience": "Experience",
+    "skills": "Skills",
+    "student": "Architecture Student at RWTH Aachen University"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "navigation": "Navigation",
+    "connect": "Connect"
+  }
+}
