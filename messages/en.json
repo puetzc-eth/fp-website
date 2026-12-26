@@ -184,15 +184,13 @@
         "period": "2024 – 2027",
         "location": "Aachen",
         "title": "RWTH Aachen University",
-        "subtitle": "B.Sc. Architecture",
-        "description": "Average grade: 1.9"
+        "subtitle": "B.Sc. Architecture"
       },
       "gymnasium": {
         "period": "2016 – 2024",
         "location": "Düsseldorf",
         "title": "Marie-Curie-Gymnasium",
-        "subtitle": "Abitur (German university entrance qualification)",
-        "description": "Average grade: 2.1"
+        "subtitle": "Abitur (German university entrance qualification)"
       },
       "ehrlWorkingStudent": {
         "period": "Oct. 2026 – today",

@@ -184,15 +184,13 @@
         "period": "2024 – 2027",
         "location": "Aachen",
         "title": "RWTH Aachen University",
-        "subtitle": "B.Sc. Architektur",
-        "description": "Durchschnittsnote: 1,9"
+        "subtitle": "B.Sc. Architektur"
       },
       "gymnasium": {
         "period": "2016 – 2024",
         "location": "Düsseldorf",
         "title": "Marie-Curie-Gymnasium",
-        "subtitle": "Abitur",
-        "description": "Durchschnittsnote: 2,1"
+        "subtitle": "Abitur"
       },
       "ehrlWorkingStudent": {
         "period": "Okt. 2026 – heute",
