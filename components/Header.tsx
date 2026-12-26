@@ -1,10 +1,13 @@
 'use client';
 
 import Link from 'next/link';
+import { Globe, Moon, Sun } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useTheme } from 'next-themes';
 import { usePathname, useRouter } from 'next/navigation';
-import { useEffect, useState } from 'react';
+import { useSyncExternalStore } from 'react';
+
+const subscribe = () => () => {};
 
 export default function Header() {
   const t = useTranslations();
@@ -12,9 +15,8 @@ export default function Header() {
   const { theme, setTheme } = useTheme();
   const pathname = usePathname();
   const router = useRouter();
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => setMounted(true), []);
+  // true on the client, false during SSR – avoids theme hydration mismatch
+  const mounted = useSyncExternalStore(subscribe, () => true, () => false);
 
   const switchLocale = () => {
     const newLocale = locale === 'de' ? 'en' : 'de';
@@ -29,14 +31,11 @@ export default function Header() {
   return (
     <header className="header">
       <div className="container">
-        <Link href={`/${locale}`} className="logo">
+        <Link href={`/${locale}/projects`} className="logo">
           {t('home.title')}
         </Link>
         
         <nav className="nav">
-          <Link href={`/${locale}`} className="nav-link">
-            {t('nav.home')}
-          </Link>
           <Link href={`/${locale}/projects`} className="nav-link">
             {t('nav.projects')}
           </Link>
@@ -51,10 +50,7 @@ export default function Header() {
             className="control-btn"
             aria-label="Toggle Language"
           >
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <circle cx="12" cy="12" r="10"/>
-              <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-            </svg>
+            <Globe size={20} />
           </button>
           
           {mounted && (
@@ -63,16 +59,7 @@ export default function Header() {
               className="control-btn"
               aria-label="Toggle Theme"
             >
-              {theme === 'light' ? (
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-                </svg>
-              ) : (
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <circle cx="12" cy="12" r="5"/>
-                  <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
-                </svg>
-              )}
+              {theme === 'light' ? <Moon size={20} /> : <Sun size={20} />}
             </button>
           )}
         </div>

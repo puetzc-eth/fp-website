@@ -1,60 +1,151 @@
 {
   "nav": {
-    "home": "Home",
     "projects": "Projects",
     "cv": "CV"
   },
   "home": {
-    "title": "Florian Pütz",
-    "subtitle": "Architecture Student",
-    "university": "RWTH Aachen University",
-    "intro": "Welcome to my portfolio website. I study architecture at RWTH Aachen University and showcase my projects and professional journey here."
+    "title": "Florian Pütz"
   },
   "projects": {
     "title": "Projects",
     "description": "A selection of my architectural works and studies.",
-    "comingSoon": "Projects will be added soon.",
-    "back": "Back",
-    "backToProjects": "Back to Projects",
-    "notFound": "Project not found",
-    "details": "Project Details",
-    "vita-tuebingen": {
-      "title": "ViTa Ward Extension Center for Psychosomatic Medicine University Hospital Tübingen",
-      "description": "Extension of the ward at the Center for Psychosomatic Medicine at Tübingen University Hospital with modern treatment rooms and therapy areas.",
-      "details": "The project includes the expansion of the existing ward infrastructure with contemporary spaces for therapy and treatment. The architecture is oriented towards the specific requirements of psychosomatic treatment and creates a healing-promoting atmosphere."
-    },
-    "berufsschule-rottenburg": {
-      "title": "Vocational School Rottenburg",
-      "description": "New building of the vocational school in Rottenburg with modern classrooms and workshops for contemporary vocational education.",
-      "details": "The design combines the functional requirements of a modern vocational school with architectural quality. Generous window areas provide natural lighting for the classrooms, while the clear building structure enables optimal orientation."
-    },
-    "wohnhaus-stuttgart": {
-      "title": "Residential Building Stuttgart",
-      "description": "Multi-family house with sustainable construction methods and communal outdoor spaces in Stuttgart.",
-      "details": "The project focuses on sustainable building with natural materials and optimized energy efficiency. Communal outdoor areas promote social interaction among residents and create quality of life in an urban context."
-    },
-    "kulturzentrum-aachen": {
-      "title": "Cultural Center Aachen",
-      "description": "Multifunctional cultural center with event halls, exhibition spaces and meeting rooms.",
-      "details": "The design creates an open, inviting place for cultural diversity. Flexible room concepts enable various usage scenarios from concerts to exhibitions to workshops. The architecture connects with the urban environment."
-    },
-    "bibliothek-karlsruhe": {
-      "title": "City Library Karlsruhe",
-      "description": "Modern city library as a public learning and meeting place with digital and analog media offerings.",
-      "details": "The concept combines traditional library functions with contemporary requirements for learning spaces and digital infrastructure. Quiet reading areas and collaborative work zones create a diverse range of spaces for all user groups."
-    },
-    "museum-koeln": {
-      "title": "Museum of Contemporary Art Cologne",
-      "description": "Museum building for contemporary art with flexible exhibition spaces and studio area.",
-      "details": "The museum's architecture focuses on neutral, adaptable exhibition spaces that give the artworks room to unfold. Natural light is deliberately used for presentation. An integrated studio area enables artist residency programs."
+    "showDetails": "Show details",
+    "hideDetails": "Hide details",
+    "items": {
+      "vita-tuebingen": {
+        "title": "ViTa Ward Extension Center for Psychosomatic Medicine University Hospital Tübingen",
+        "subtitle": "Extension of the ward at the Center for Psychosomatic Medicine at Tübingen University Hospital with modern treatment rooms and therapy areas.",
+        "details": "The project includes the expansion of the existing ward infrastructure with contemporary spaces for therapy and treatment. The architecture is oriented towards the specific requirements of psychosomatic treatment and creates a healing-promoting atmosphere."
+      },
+      "berufsschule-rottenburg": {
+        "title": "Vocational School Rottenburg",
+        "subtitle": "New building of the vocational school in Rottenburg with modern classrooms and workshops for contemporary vocational education.",
+        "details": "The design combines the functional requirements of a modern vocational school with architectural quality. Generous window areas provide natural lighting for the classrooms, while the clear building structure enables optimal orientation."
+      },
+      "wohnhaus-stuttgart": {
+        "title": "Residential Building Stuttgart",
+        "subtitle": "Multi-family house with sustainable construction methods and communal outdoor spaces in Stuttgart.",
+        "details": "The project focuses on sustainable building with natural materials and optimized energy efficiency. Communal outdoor areas promote social interaction among residents and create quality of life in an urban context."
+      },
+      "kulturzentrum-aachen": {
+        "title": "Cultural Center Aachen",
+        "subtitle": "Multifunctional cultural center with event halls, exhibition spaces and meeting rooms.",
+        "details": "The design creates an open, inviting place for cultural diversity. Flexible room concepts enable various usage scenarios from concerts to exhibitions to workshops. The architecture connects with the urban environment."
+      },
+      "bibliothek-karlsruhe": {
+        "title": "City Library Karlsruhe",
+        "subtitle": "Modern city library as a public learning and meeting place with digital and analog media offerings.",
+        "details": "The concept combines traditional library functions with contemporary requirements for learning spaces and digital infrastructure. Quiet reading areas and collaborative work zones create a diverse range of spaces for all user groups."
+      },
+      "museum-koeln": {
+        "title": "Museum of Contemporary Art Cologne",
+        "subtitle": "Museum building for contemporary art with flexible exhibition spaces and studio area.",
+        "details": "The museum's architecture focuses on neutral, adaptable exhibition spaces that give the artworks room to unfold. Natural light is deliberately used for presentation. An integrated studio area enables artist residency programs."
+      }
     }
   },
   "cv": {
     "title": "Curriculum Vitae",
-    "education": "Education",
-    "experience": "Experience",
-    "skills": "Skills",
-    "student": "Architecture Student at RWTH Aachen University"
+    "sections": {
+      "education": "Education",
+      "experience": "Professional Experience",
+      "voluntary": "Voluntary Activities",
+      "skills": "Skills"
+    },
+    "entries": {
+      "rwth": {
+        "period": "2024 – 2027",
+        "location": "Aachen",
+        "title": "RWTH Aachen University",
+        "subtitle": "B.Sc. Architecture",
+        "description": "Average grade: 1.9"
+      },
+      "gymnasium": {
+        "period": "2016 – 2024",
+        "location": "Düsseldorf",
+        "title": "Marie-Curie-Gymnasium",
+        "subtitle": "Abitur (German university entrance qualification)",
+        "description": "Average grade: 2.1"
+      },
+      "ehrlWorkingStudent": {
+        "period": "Oct. 2026 – today",
+        "location": "Zurich, CH",
+        "title": "EHRL BIELICKY architects GmbH",
+        "subtitle": "Working student"
+      },
+      "ehrlInternship": {
+        "period": "Sep. 2026 – Oct. 2026",
+        "location": "Zurich, CH",
+        "title": "EHRL BIELICKY architects GmbH",
+        "subtitle": "Internship (5 weeks)",
+        "description": "Involvement in the detailed design phase of a renovation project in Appenzell, experience in on-site coordination and communication with contractors."
+      },
+      "carpentry": {
+        "period": "Sep. 2025 – Mar. 2026",
+        "location": "Düsseldorf",
+        "title": "Schreinerei Jürgensen und Hillesheim GmbH",
+        "subtitle": "Carpentry internship (8 weeks)",
+        "description": "Internship on a construction site with responsibilities in installation, planning and construction."
+      },
+      "schoolInternship": {
+        "period": "Jun. 2022",
+        "location": "Düsseldorf",
+        "title": "Schreinerei Jürgensen und Hillesheim GmbH",
+        "subtitle": "School internship (2 weeks)",
+        "description": "Gained experience in customer interaction and the construction of timber joints."
+      },
+      "studentCouncil": {
+        "period": "Oct. 2025 – today",
+        "location": "Aachen",
+        "title": "Architecture Students' Council, RWTH Aachen University",
+        "description": "Member of the Study Advisory Board and the Architecture Students' Council."
+      },
+      "conference": {
+        "period": "21.01. – 22.01.2026",
+        "location": "Aachen",
+        "title": "8th Aachen Conference “Identität der Architektur – Zweck”",
+        "subtitle": "Contribution to the organisation",
+        "description": "Preparation, setup and dismantling, as well as various tasks throughout the event day."
+      }
+    },
+    "skills": {
+      "languages": {
+        "title": "Languages",
+        "items": {
+          "german": "German – native language",
+          "english": "English – fluent, spoken and written",
+          "latin": "Latin – Latinum (Advanced Latin Certificate)",
+          "spanish": "Spanish – basic proficiency from school"
+        }
+      },
+      "cad": {
+        "title": "CAD",
+        "level": "Advanced proficiency",
+        "items": {
+          "autocad": "AutoCAD",
+          "rayon": "Rayon.Design",
+          "archicad": "ArchiCAD"
+        }
+      },
+      "office": {
+        "title": "MS Office",
+        "level": "Advanced proficiency",
+        "items": {
+          "word": "Word",
+          "excel": "Excel",
+          "powerpoint": "PowerPoint"
+        }
+      },
+      "adobe": {
+        "title": "Adobe CC",
+        "level": "Basic proficiency",
+        "items": {
+          "indesign": "InDesign",
+          "photoshop": "Photoshop",
+          "illustrator": "Illustrator"
+        }
+      }
+    }
   },
   "footer": {
     "rights": "All rights reserved",
