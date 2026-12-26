@@ -9,38 +9,165 @@
   "projects": {
     "title": "Projects",
     "description": "A selection of my architectural works and studies.",
-    "showDetails": "Show details",
-    "hideDetails": "Hide details",
+    "openProject": "Open project",
+    "backToProjects": "All projects",
+    "gallery": "Photos",
+    "photoComingSoon": "Photo coming soon",
     "items": {
       "vita-tuebingen": {
         "title": "ViTa Ward Extension Center for Psychosomatic Medicine University Hospital Tübingen",
         "subtitle": "Extension of the ward at the Center for Psychosomatic Medicine at Tübingen University Hospital with modern treatment rooms and therapy areas.",
-        "details": "The project includes the expansion of the existing ward infrastructure with contemporary spaces for therapy and treatment. The architecture is oriented towards the specific requirements of psychosomatic treatment and creates a healing-promoting atmosphere."
+        "details": "The project includes the expansion of the existing ward infrastructure with contemporary spaces for therapy and treatment. The architecture is oriented towards the specific requirements of psychosomatic treatment and creates a healing-promoting atmosphere.",
+        "sections": [
+          {
+            "heading": "Site and Context",
+            "paragraphs": [
+              "The Center for Psychosomatic Medicine sits at the edge of the Tübingen hospital campus, embedded in a loosely built-up slope with mature trees. The extension connects to the existing building without dominating it and uses the topography to open the new wing towards the valley.",
+              "A key goal was to preserve existing paths while creating a calm, sheltered outdoor space for patients."
+            ]
+          },
+          {
+            "heading": "Design Concept",
+            "paragraphs": [
+              "A two-storey volume with two courtyards divides the ward into manageable living groups. Short distances, natural light and views to the outside provide orientation and create an atmosphere far removed from everyday hospital life."
+            ]
+          },
+          {
+            "heading": "Structure and Materials",
+            "paragraphs": [
+              "The building is planned as a timber-hybrid structure. Exposed timber surfaces, clay plaster and large glazed areas shape the interiors and support a healthy indoor climate."
+            ]
+          }
+        ]
       },
       "berufsschule-rottenburg": {
         "title": "Vocational School Rottenburg",
         "subtitle": "New building of the vocational school in Rottenburg with modern classrooms and workshops for contemporary vocational education.",
-        "details": "The design combines the functional requirements of a modern vocational school with architectural quality. Generous window areas provide natural lighting for the classrooms, while the clear building structure enables optimal orientation."
+        "details": "The design combines the functional requirements of a modern vocational school with architectural quality. Generous window areas provide natural lighting for the classrooms, while the clear building structure enables optimal orientation.",
+        "sections": [
+          {
+            "heading": "Site and Context",
+            "paragraphs": [
+              "The site lies between the old town and the banks of the Neckar. The new building mediates between the small-scale buildings to the north and the large commercial buildings to the south."
+            ]
+          },
+          {
+            "heading": "Design Concept",
+            "paragraphs": [
+              "A central learning hall connects theory and workshop areas. It serves as meeting point, exhibition space and assembly hall at once, making the practical work of the apprentices visible.",
+              "Classrooms are organised in clusters that can be flexibly combined."
+            ]
+          },
+          {
+            "heading": "Structure and Materials",
+            "paragraphs": [
+              "A reinforced concrete frame with a timber rainscreen facade allows column-free workshops and future conversions. Sawtooth roofs bring even north light into the workshop halls."
+            ]
+          }
+        ]
       },
       "wohnhaus-stuttgart": {
         "title": "Residential Building Stuttgart",
         "subtitle": "Multi-family house with sustainable construction methods and communal outdoor spaces in Stuttgart.",
-        "details": "The project focuses on sustainable building with natural materials and optimized energy efficiency. Communal outdoor areas promote social interaction among residents and create quality of life in an urban context."
+        "details": "The project focuses on sustainable building with natural materials and optimized energy efficiency. Communal outdoor areas promote social interaction among residents and create quality of life in an urban context.",
+        "sections": [
+          {
+            "heading": "Site and Context",
+            "paragraphs": [
+              "The vacant lot in Stuttgart-West is characterised by 19th-century perimeter blocks and dense courtyards. The building closes the gap and opens the courtyard to the neighbourhood."
+            ]
+          },
+          {
+            "heading": "Design Concept",
+            "paragraphs": [
+              "Twelve apartments of different sizes are grouped around an open staircase that works as a meeting space. A shared roof terrace and a garden courtyard complement the private outdoor areas."
+            ]
+          },
+          {
+            "heading": "Structure and Materials",
+            "paragraphs": [
+              "Solid timber floors on a mineral base, a facade made of recycled bricks and a photovoltaic system on the roof reduce the carbon footprint over the entire life cycle."
+            ]
+          }
+        ]
       },
       "kulturzentrum-aachen": {
         "title": "Cultural Center Aachen",
         "subtitle": "Multifunctional cultural center with event halls, exhibition spaces and meeting rooms.",
-        "details": "The design creates an open, inviting place for cultural diversity. Flexible room concepts enable various usage scenarios from concerts to exhibitions to workshops. The architecture connects with the urban environment."
+        "details": "The design creates an open, inviting place for cultural diversity. Flexible room concepts enable various usage scenarios from concerts to exhibitions to workshops. The architecture connects with the urban environment.",
+        "sections": [
+          {
+            "heading": "Site and Context",
+            "paragraphs": [
+              "Located at the transition between the city centre and the university district, the cultural center is meant to bring students and citizens together. A new square forms the entrance."
+            ]
+          },
+          {
+            "heading": "Design Concept",
+            "paragraphs": [
+              "A large hall, several studios and a foyer that can open completely to the square make up the programme. The rooms are arranged so that parallel events are possible.",
+              "During the day, the foyer serves as an open place to stay and animates the square even without events."
+            ]
+          },
+          {
+            "heading": "Structure and Materials",
+            "paragraphs": [
+              "Exposed concrete, oak and textile acoustic elements create a robust yet warm atmosphere."
+            ]
+          }
+        ]
       },
       "bibliothek-karlsruhe": {
         "title": "City Library Karlsruhe",
         "subtitle": "Modern city library as a public learning and meeting place with digital and analog media offerings.",
-        "details": "The concept combines traditional library functions with contemporary requirements for learning spaces and digital infrastructure. Quiet reading areas and collaborative work zones create a diverse range of spaces for all user groups."
+        "details": "The concept combines traditional library functions with contemporary requirements for learning spaces and digital infrastructure. Quiet reading areas and collaborative work zones create a diverse range of spaces for all user groups.",
+        "sections": [
+          {
+            "heading": "Site and Context",
+            "paragraphs": [
+              "The library is located on one of the main axes of Karlsruhe's fan-shaped city layout. The building adopts the eaves heights of its surroundings and marks the corner with a recessed entrance."
+            ]
+          },
+          {
+            "heading": "Design Concept",
+            "paragraphs": [
+              "From the lively ground floor with café and event space, the route leads upwards into increasingly quiet areas. A continuous void connects the levels visually.",
+              "Group rooms, media labs and silent reading areas offer different working atmospheres."
+            ]
+          },
+          {
+            "heading": "Structure and Materials",
+            "paragraphs": [
+              "A facade of vertical ceramic fins filters daylight and protects the collection from direct sunlight."
+            ]
+          }
+        ]
       },
       "museum-koeln": {
         "title": "Museum of Contemporary Art Cologne",
         "subtitle": "Museum building for contemporary art with flexible exhibition spaces and studio area.",
-        "details": "The museum's architecture focuses on neutral, adaptable exhibition spaces that give the artworks room to unfold. Natural light is deliberately used for presentation. An integrated studio area enables artist residency programs."
+        "details": "The museum's architecture focuses on neutral, adaptable exhibition spaces that give the artworks room to unfold. Natural light is deliberately used for presentation. An integrated studio area enables artist residency programs.",
+        "sections": [
+          {
+            "heading": "Site and Context",
+            "paragraphs": [
+              "The museum stands on the banks of the Rhine, next to historic warehouses. The design adopts their scale and rhythm and reinterprets them."
+            ]
+          },
+          {
+            "heading": "Design Concept",
+            "paragraphs": [
+              "A sequence of differently proportioned exhibition rooms allows changing presentations, from small-format works to large installations.",
+              "Studios for artists in residence are visibly placed on the ground floor, making the creation of art tangible."
+            ]
+          },
+          {
+            "heading": "Structure and Materials",
+            "paragraphs": [
+              "Skylights with light-directing elements bring controlled daylight into the galleries. Walls of slurried masonry form a calm backdrop for the art."
+            ]
+          }
+        ]
       }
     }
   },

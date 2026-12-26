@@ -9,38 +9,165 @@
   "projects": {
     "title": "Projekte",
     "description": "Eine Auswahl meiner architektonischen Arbeiten und Studien.",
-    "showDetails": "Details anzeigen",
-    "hideDetails": "Details ausblenden",
+    "openProject": "Projekt öffnen",
+    "backToProjects": "Alle Projekte",
+    "gallery": "Fotos",
+    "photoComingSoon": "Foto folgt",
     "items": {
       "vita-tuebingen": {
         "title": "ViTa Stationserweiterung Zentrum für Psychosomatik Universitätsklinikum Tübingen",
         "subtitle": "Erweiterung der Station des Zentrums für Psychosomatik am Universitätsklinikum Tübingen mit modernen Behandlungsräumen und Therapieflächen.",
-        "details": "Das Projekt umfasst die Erweiterung der bestehenden Stationsinfrastruktur mit zeitgemäßen Räumlichkeiten für Therapie und Behandlung. Die Architektur orientiert sich an den spezifischen Anforderungen psychosomatischer Behandlung und schafft eine heilungsfördernde Atmosphäre."
+        "details": "Das Projekt umfasst die Erweiterung der bestehenden Stationsinfrastruktur mit zeitgemäßen Räumlichkeiten für Therapie und Behandlung. Die Architektur orientiert sich an den spezifischen Anforderungen psychosomatischer Behandlung und schafft eine heilungsfördernde Atmosphäre.",
+        "sections": [
+          {
+            "heading": "Ort und Kontext",
+            "paragraphs": [
+              "Das Zentrum für Psychosomatik liegt am Rand des Tübinger Klinikgeländes, eingebettet in einen locker bebauten Hang mit altem Baumbestand. Die Erweiterung schließt an den Bestand an, ohne ihn zu dominieren, und nutzt die Topografie, um den Neubau zum Tal hin zu öffnen.",
+              "Wichtig war, die bestehenden Wegebeziehungen zu erhalten und gleichzeitig einen ruhigen, geschützten Außenraum für Patientinnen und Patienten zu schaffen."
+            ]
+          },
+          {
+            "heading": "Entwurfskonzept",
+            "paragraphs": [
+              "Ein zweigeschossiger Riegel mit zwei Innenhöfen gliedert die Station in überschaubare Wohngruppen. Kurze Wege, natürliche Belichtung und Blickbezüge nach außen sollen Orientierung geben und eine Atmosphäre fern vom typischen Klinikalltag schaffen."
+            ]
+          },
+          {
+            "heading": "Konstruktion und Materialität",
+            "paragraphs": [
+              "Der Neubau ist als Holz-Hybridkonstruktion geplant. Sichtbare Holzoberflächen, Lehmputz und großformatige Verglasungen prägen die Innenräume und unterstützen ein gesundes Raumklima."
+            ]
+          }
+        ]
       },
       "berufsschule-rottenburg": {
         "title": "Berufsschule Rottenburg",
         "subtitle": "Neubau der Berufsschule in Rottenburg mit modernen Unterrichtsräumen und Werkstätten für zeitgemäße berufliche Bildung.",
-        "details": "Der Entwurf verbindet funktionale Anforderungen einer modernen Berufsschule mit architektonischer Qualität. Großzügige Fensterflächen sorgen für natürliche Belichtung der Unterrichtsräume, während die klare Gebäudestruktur optimale Orientierung ermöglicht."
+        "details": "Der Entwurf verbindet funktionale Anforderungen einer modernen Berufsschule mit architektonischer Qualität. Großzügige Fensterflächen sorgen für natürliche Belichtung der Unterrichtsräume, während die klare Gebäudestruktur optimale Orientierung ermöglicht.",
+        "sections": [
+          {
+            "heading": "Ort und Kontext",
+            "paragraphs": [
+              "Das Grundstück liegt zwischen Altstadt und Neckarufer. Der Neubau vermittelt zwischen der kleinteiligen Bebauung im Norden und den großmaßstäblichen Gewerbebauten im Süden."
+            ]
+          },
+          {
+            "heading": "Entwurfskonzept",
+            "paragraphs": [
+              "Eine zentrale Lernhalle verbindet Theorie- und Werkstattbereiche. Sie dient als Treffpunkt, Ausstellungsfläche und Aula zugleich und macht die praktische Arbeit der Auszubildenden sichtbar.",
+              "Die Unterrichtsräume sind in Clustern organisiert, die flexibel zusammengeschaltet werden können."
+            ]
+          },
+          {
+            "heading": "Konstruktion und Materialität",
+            "paragraphs": [
+              "Ein Stahlbetonskelett mit vorgehängter Holzfassade erlaubt stützenfreie Werkstätten und spätere Umnutzungen. Sheddächer bringen gleichmäßiges Nordlicht in die Werkhallen."
+            ]
+          }
+        ]
       },
       "wohnhaus-stuttgart": {
         "title": "Wohnhaus Stuttgart",
         "subtitle": "Mehrfamilienhaus mit nachhaltiger Bauweise und gemeinschaftlichen Außenräumen im Stuttgarter Stadtgebiet.",
-        "details": "Das Projekt setzt auf nachhaltiges Bauen mit natürlichen Materialien und optimierter Energieeffizienz. Gemeinschaftlich nutzbare Außenräume fördern soziale Interaktion zwischen den Bewohnern und schaffen Lebensqualität im urbanen Kontext."
+        "details": "Das Projekt setzt auf nachhaltiges Bauen mit natürlichen Materialien und optimierter Energieeffizienz. Gemeinschaftlich nutzbare Außenräume fördern soziale Interaktion zwischen den Bewohnern und schaffen Lebensqualität im urbanen Kontext.",
+        "sections": [
+          {
+            "heading": "Ort und Kontext",
+            "paragraphs": [
+              "Die Baulücke im Stuttgarter Westen ist geprägt von gründerzeitlichen Blockrändern und dichten Innenhöfen. Das Wohnhaus schließt die Lücke und öffnet den Hof zur Nachbarschaft."
+            ]
+          },
+          {
+            "heading": "Entwurfskonzept",
+            "paragraphs": [
+              "Zwölf Wohnungen unterschiedlicher Größe gruppieren sich um ein offenes Treppenhaus, das als Begegnungsraum funktioniert. Eine gemeinschaftliche Dachterrasse und ein Gartenhof ergänzen die privaten Freiräume."
+            ]
+          },
+          {
+            "heading": "Konstruktion und Materialität",
+            "paragraphs": [
+              "Massivholzdecken auf einem mineralischen Sockel, eine Fassade aus Recyclingziegeln und eine Photovoltaikanlage auf dem Dach senken den CO₂-Fußabdruck über den gesamten Lebenszyklus."
+            ]
+          }
+        ]
       },
       "kulturzentrum-aachen": {
         "title": "Kulturzentrum Aachen",
         "subtitle": "Multifunktionales Kulturzentrum mit Veranstaltungssälen, Ausstellungsflächen und Begegnungsräumen.",
-        "details": "Der Entwurf schafft einen offenen, einladenden Ort für kulturelle Vielfalt. Flexible Raumkonzepte ermöglichen verschiedenste Nutzungsszenarien von Konzerten über Ausstellungen bis zu Workshops. Die Architektur verbindet sich mit dem städtischen Umfeld."
+        "details": "Der Entwurf schafft einen offenen, einladenden Ort für kulturelle Vielfalt. Flexible Raumkonzepte ermöglichen verschiedenste Nutzungsszenarien von Konzerten über Ausstellungen bis zu Workshops. Die Architektur verbindet sich mit dem städtischen Umfeld.",
+        "sections": [
+          {
+            "heading": "Ort und Kontext",
+            "paragraphs": [
+              "Am Übergang zwischen Innenstadt und Hochschulviertel gelegen, soll das Kulturzentrum Studierende und Stadtgesellschaft zusammenbringen. Ein neuer Platz bildet das Entrée."
+            ]
+          },
+          {
+            "heading": "Entwurfskonzept",
+            "paragraphs": [
+              "Ein großer Saal, mehrere Studios und ein Foyer, das sich vollständig zum Platz öffnen lässt, bilden das Raumprogramm. Die Räume sind so angeordnet, dass parallele Veranstaltungen möglich sind.",
+              "Das Foyer ist tagsüber als offener Aufenthaltsort nutzbar und belebt den Platz auch ohne Programm."
+            ]
+          },
+          {
+            "heading": "Konstruktion und Materialität",
+            "paragraphs": [
+              "Sichtbeton, Eichenholz und textile Akustikelemente sorgen für eine robuste und zugleich warme Atmosphäre."
+            ]
+          }
+        ]
       },
       "bibliothek-karlsruhe": {
         "title": "Stadtbibliothek Karlsruhe",
         "subtitle": "Moderne Stadtbibliothek als öffentlicher Lern- und Begegnungsort mit digitalen und analogen Medienangeboten.",
-        "details": "Das Konzept verbindet traditionelle Bibliotheksfunktionen mit zeitgemäßen Anforderungen an Lernräume und digitale Infrastruktur. Ruhige Lesebereiche und kollaborative Arbeitszonen schaffen ein vielfältiges Raumangebot für alle Nutzergruppen."
+        "details": "Das Konzept verbindet traditionelle Bibliotheksfunktionen mit zeitgemäßen Anforderungen an Lernräume und digitale Infrastruktur. Ruhige Lesebereiche und kollaborative Arbeitszonen schaffen ein vielfältiges Raumangebot für alle Nutzergruppen.",
+        "sections": [
+          {
+            "heading": "Ort und Kontext",
+            "paragraphs": [
+              "Die Bibliothek liegt an einer der Hauptachsen der Fächerstadt. Der Baukörper nimmt die Traufhöhen der Umgebung auf und markiert die Ecke mit einem zurückgesetzten Eingangsbereich."
+            ]
+          },
+          {
+            "heading": "Entwurfskonzept",
+            "paragraphs": [
+              "Vom lebendigen Erdgeschoss mit Café und Veranstaltungsfläche führt der Weg nach oben in immer ruhigere Bereiche. Ein durchgehender Luftraum verbindet die Ebenen visuell.",
+              "Gruppenräume, Medienlabore und stille Leseplätze bieten unterschiedliche Arbeitsatmosphären."
+            ]
+          },
+          {
+            "heading": "Konstruktion und Materialität",
+            "paragraphs": [
+              "Eine Fassade aus vertikalen Keramiklamellen filtert das Tageslicht und schützt die Bestände vor direkter Sonneneinstrahlung."
+            ]
+          }
+        ]
       },
       "museum-koeln": {
         "title": "Museum für Zeitgenössische Kunst Köln",
         "subtitle": "Museumsbau für zeitgenössische Kunst mit flexiblen Ausstellungsräumen und Atelierbereich.",
-        "details": "Die Architektur des Museums setzt auf neutrale, wandelbare Ausstellungsräume, die den Kunstwerken Raum zur Entfaltung geben. Natürliches Licht wird gezielt für die Präsentation eingesetzt. Ein integrierter Atelierbereich ermöglicht Künstlerresidenzprogramme."
+        "details": "Die Architektur des Museums setzt auf neutrale, wandelbare Ausstellungsräume, die den Kunstwerken Raum zur Entfaltung geben. Natürliches Licht wird gezielt für die Präsentation eingesetzt. Ein integrierter Atelierbereich ermöglicht Künstlerresidenzprogramme.",
+        "sections": [
+          {
+            "heading": "Ort und Kontext",
+            "paragraphs": [
+              "Das Museum steht am Rheinufer in direkter Nachbarschaft zu historischen Lagerhäusern. Der Entwurf übernimmt deren Maßstab und Rhythmus und interpretiert sie neu."
+            ]
+          },
+          {
+            "heading": "Entwurfskonzept",
+            "paragraphs": [
+              "Eine Abfolge unterschiedlich proportionierter Ausstellungsräume ermöglicht wechselnde Präsentationen von kleinformatigen Arbeiten bis zu raumgreifenden Installationen.",
+              "Ateliers für Künstlerinnen und Künstler in Residenz liegen sichtbar im Erdgeschoss und machen den Entstehungsprozess von Kunst erlebbar."
+            ]
+          },
+          {
+            "heading": "Konstruktion und Materialität",
+            "paragraphs": [
+              "Oberlichter mit Lichtlenkung bringen kontrolliertes Tageslicht in die Säle. Wände aus geschlämmtem Mauerwerk bilden einen ruhigen Hintergrund für die Kunst."
+            ]
+          }
+        ]
       }
     }
   },

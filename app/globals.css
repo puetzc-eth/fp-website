@@ -155,8 +155,17 @@ body {
 
 .project-row-image {
   position: relative;
+  display: block;
   width: 100%;
   aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--border);
+}
+
+.project-image-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
   overflow: hidden;
   background: var(--border);
 }
@@ -191,6 +200,16 @@ body {
   margin-bottom: 0.5rem;
 }
 
+.project-row-title a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.project-row-title a:hover {
+  color: var(--accent-hover);
+}
+
 .project-row-subtitle {
   color: var(--muted);
   line-height: 1.6;
@@ -223,9 +242,95 @@ body {
   border-color: var(--accent);
 }
 
-.project-details {
-  margin-top: 1.25rem;
-  line-height: 1.7;
+/* Project Detail */
+.project-detail {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 2.5rem;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.back-link:hover {
+  color: var(--accent-hover);
+}
+
+.project-detail-header {
+  margin-bottom: 2.5rem;
+}
+
+.project-detail-title {
+  font-size: 2.25rem;
+  font-weight: 300;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+}
+
+.project-detail-subtitle {
+  font-size: 1.1rem;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+}
+
+.project-detail-meta {
+  font-size: 0.9rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.project-detail-hero {
+  aspect-ratio: 16 / 9;
+  height: auto;
+  margin-bottom: 3rem;
+}
+
+.project-detail-body {
+  max-width: 720px;
+  margin-bottom: 4rem;
+}
+
+.project-detail-lead {
+  font-size: 1.15rem;
+  line-height: 1.75;
+  margin-bottom: 2.5rem;
+}
+
+.project-detail-section {
+  margin-bottom: 2.5rem;
+}
+
+.project-detail-section h2,
+.project-gallery h2 {
+  font-size: 1.35rem;
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+.project-detail-section p {
+  color: var(--muted);
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.project-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.project-gallery-grid .project-image-frame {
+  aspect-ratio: 4 / 3;
+  height: auto;
 }
 
 /* CV Timeline */
@@ -438,6 +543,14 @@ body {
   .project-row {
     grid-template-columns: 1fr;
     gap: 1.25rem;
+  }
+
+  .project-detail-title {
+    font-size: 1.75rem;
+  }
+
+  .project-gallery-grid {
+    grid-template-columns: 1fr;
   }
 
   .timeline-item {
