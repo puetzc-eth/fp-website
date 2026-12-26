@@ -4,14 +4,13 @@ import { use } from 'react';
 
 const sections = [
   { id: 'education', items: ['rwth', 'gymnasium'] },
-  { id: 'experience', items: ['ehrlWorkingStudent', 'ehrlInternship', 'carpentry', 'schoolInternship'] },
+  { id: 'experience', items: ['ehrlWorkingStudent', 'ehrlInternship', 'carpentry'] },
   { id: 'voluntary', items: ['studentCouncil', 'conference'] }
 ] as const;
 
 const skillGroups = [
-  { id: 'languages', items: ['german', 'english', 'latin', 'spanish'] },
-  { id: 'cad', items: ['autocad', 'rayon', 'archicad'] },
-  { id: 'office', items: ['word', 'excel', 'powerpoint'] },
+  { id: 'languages', items: ['german', 'english', 'spanish', 'latin'] },
+  { id: 'cad', items: ['archicad', 'autocad', 'rayon'] },
   { id: 'adobe', items: ['indesign', 'photoshop', 'illustrator'] }
 ] as const;
 
@@ -65,9 +64,6 @@ export default function CVPage({ params }: PageProps<'/[locale]/cv'>) {
           {skillGroups.map((group) => (
             <div key={group.id} className="skill-category">
               <h3>{t(`skills.${group.id}.title`)}</h3>
-              {t.has(`skills.${group.id}.level`) && (
-                <p className="skill-level">{t(`skills.${group.id}.level`)}</p>
-              )}
               <ul>
                 {group.items.map((item) => (
                   <li key={item}>{t(`skills.${group.id}.items.${item}`)}</li>

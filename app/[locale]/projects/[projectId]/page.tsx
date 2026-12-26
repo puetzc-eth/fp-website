@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
@@ -11,8 +12,6 @@ type Section = {
   heading: string;
   paragraphs: string[];
 };
-
-const GALLERY_PLACEHOLDERS = 4;
 
 export const dynamicParams = false;
 
@@ -28,9 +27,10 @@ export async function generateMetadata({
   const { locale, projectId } = await params;
   if (!getProject(projectId)) return {};
   const t = await getTranslations({ locale, namespace: 'projects' });
+  const key = `items.${projectId}`;
   return {
-    title: t(`items.${projectId}.title`),
-    description: t(`items.${projectId}.subtitle`)
+    title: t(`${key}.title`),
+    description: t.has(`${key}.subtitle`) ? t(`${key}.subtitle`) : undefined
   };
 }
 
@@ -46,9 +46,11 @@ export default async function ProjectDetailPage({
   const t = await getTranslations('projects');
   const key = `items.${project.id}` as const;
   const title = t(`${key}.title`);
-  const sections = t.raw(`${key}.sections`) as Section[];
-  const gallery: (string | undefined)[] =
-    project.gallery.length > 0 ? project.gallery : Array(GALLERY_PLACEHOLDERS).fill(undefined);
+  const sections = t.has(`${key}.sections`) ? (t.raw(`${key}.sections`) as Section[]) : [];
+  const meta = [`${key}.subtitle`, `${key}.period`]
+    .filter((k) => t.has(k))
+    .map((k) => t(k))
+    .join(' · ');
 
   return (
     <main className="main">
@@ -60,23 +62,22 @@ export default async function ProjectDetailPage({
 
         <header className="project-detail-header">
           <h1 className="project-detail-title">{title}</h1>
-          <p className="project-detail-subtitle">{t(`${key}.subtitle`)}</p>
-          <p className="project-detail-meta">
-            {project.location} · {project.period}
-          </p>
+          {meta && <p className="project-detail-meta">{meta}</p>}
         </header>
 
-        <ProjectImage
-          src={project.cover}
-          alt={title}
-          placeholder={project.location}
-          sizes="(max-width: 900px) 100vw, 900px"
-          className="project-detail-hero"
-          priority
-        />
+        {project.cover && (
+          <ProjectImage
+            src={project.cover}
+            alt={title}
+            placeholder={title}
+            sizes="(max-width: 900px) 100vw, 900px"
+            className="project-detail-hero"
+            priority
+          />
+        )}
 
         <div className="project-detail-body">
-          <p className="project-detail-lead">{t(`${key}.details`)}</p>
+          {sections.length === 0 && <p className="project-detail-empty">{t('contentComingSoon')}</p>}
 
           {sections.map((section) => (
             <section key={section.heading} className="project-detail-section">
@@ -86,22 +87,42 @@ export default async function ProjectDetailPage({
               ))}
             </section>
           ))}
+
+          {(t.has(`${key}.team`) || t.has(`${key}.chairs`)) && (
+            <dl className="project-credits">
+              {t.has(`${key}.team`) && (
+                <div>
+                  <dt>{t('team')}</dt>
+                  <dd>{t(`${key}.team`)}</dd>
+                </div>
+              )}
+              {t.has(`${key}.chairs`) && (
+                <div>
+                  <dt>{t('chairs')}</dt>
+                  <dd>{t(`${key}.chairs`)}</dd>
+                </div>
+              )}
+            </dl>
+          )}
         </div>
 
-        <section className="project-gallery" aria-label={t('gallery')}>
-          <h2>{t('gallery')}</h2>
-          <div className="project-gallery-grid">
-            {gallery.map((src, i) => (
-              <ProjectImage
-                key={src ?? i}
-                src={src}
-                alt={`${title} – ${i + 1}`}
-                placeholder={t('photoComingSoon')}
-                sizes="(max-width: 768px) 100vw, 450px"
-              />
-            ))}
-          </div>
-        </section>
+        {project.gallery.length > 0 && (
+          <section className="project-gallery" aria-label={t('gallery')}>
+            <h2>{t('gallery')}</h2>
+            <div className="project-gallery-grid">
+              {project.gallery.map((photo, i) => (
+                <Image
+                  key={photo.src}
+                  src={photo.src}
+                  alt={`${title} – ${i + 1}`}
+                  width={photo.width}
+                  height={photo.height}
+                  sizes="(max-width: 768px) 100vw, 450px"
+                />
+              ))}
+            </div>
+          </section>
+        )}
       </article>
     </main>
   );

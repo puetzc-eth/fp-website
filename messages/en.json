@@ -8,166 +8,120 @@
   },
   "projects": {
     "title": "Projects",
-    "description": "A selection of my architectural works and studies.",
+    "projectsHeading": "Projects",
+    "associatedHeading": "Associated Projects",
     "openProject": "Open project",
     "backToProjects": "All projects",
     "gallery": "Photos",
-    "photoComingSoon": "Photo coming soon",
+    "team": "Project team",
+    "chairs": "Chairs",
+    "contentComingSoon": "Content coming soon.",
+    "associated": {
+      "034": "034 House in Appenzell",
+      "047": "047 Community Hall in Riein",
+      "049": "049 House in Frauenfeld",
+      "050": "050 Competition in Lucerne"
+    },
     "items": {
-      "vita-tuebingen": {
-        "title": "ViTa Ward Extension Center for Psychosomatic Medicine University Hospital Tübingen",
-        "subtitle": "Extension of the ward at the Center for Psychosomatic Medicine at Tübingen University Hospital with modern treatment rooms and therapy areas.",
-        "details": "The project includes the expansion of the existing ward infrastructure with contemporary spaces for therapy and treatment. The architecture is oriented towards the specific requirements of psychosomatic treatment and creates a healing-promoting atmosphere.",
+      "sports-factory": {
+        "title": "Sports Factory",
+        "subtitle": "Sports hall, Aachen",
+        "period": "Apr – Aug 2026",
+        "team": "Fritz Merten, Florian Pütz, Hannah Jung, Johannes Jaeger, Lennart Kaspar, Tim Knollenberg",
+        "chairs": "Chair of Building Construction, Chair of Building Systems, Chair of Structural Design",
         "sections": [
           {
-            "heading": "Site and Context",
+            "heading": "Brief",
             "paragraphs": [
-              "The Center for Psychosomatic Medicine sits at the edge of the Tübingen hospital campus, embedded in a loosely built-up slope with mature trees. The extension connects to the existing building without dominating it and uses the topography to open the new wing towards the valley.",
-              "A key goal was to preserve existing paths while creating a calm, sheltered outdoor space for patients."
+              "The “Sports Factory” is a fictional design project with the task of developing a multifunctional sports hall that goes beyond a single sport and spatially and programmatically extends the planned sports campus in Aachen’s Soers district.",
+              "The design was based on a given room programme and padel as the primary use. The aim was to develop a flexible building that accommodates different sports and event formats while fitting into the existing and planned structure of the sports campus."
             ]
           },
           {
             "heading": "Design Concept",
             "paragraphs": [
-              "A two-storey volume with two courtyards divides the ward into manageable living groups. Short distances, natural light and views to the outside provide orientation and create an atmosphere far removed from everyday hospital life."
+              "The design is based on a tripartite principle: the hall is divided into an outdoor and an indoor sports hall as well as an area for ancillary rooms with changing rooms, storage and other service functions. The three areas are formed as elongated volumes that largely correspond in their construction and architectural expression.",
+              "The deliberate arrangement of the volumes creates a clear spatial hierarchy. The sports areas are framed by the ancillary rooms, which thus act as a connecting element between the individual halls."
             ]
           },
           {
             "heading": "Structure and Materials",
             "paragraphs": [
-              "The building is planned as a timber-hybrid structure. Exposed timber surfaces, clay plaster and large glazed areas shape the interiors and support a healthy indoor climate."
+              "The hall’s exterior is defined by an industrial character: north-facing sawtooth roofs and a continuous corrugated metal facade shape the building envelope. The aim of the technical and structural development was a clear spatial concept that creates a good building with simple means. Atmosphere plays a particular role, especially with regard to the site.",
+              "The roof shape provides the halls with even, diffuse north light while offering surfaces for photovoltaic panels. The outdoor sports area is clad in perforated corrugated metal, which creates a stronger connection to the site and loosens the spatial impression.",
+              "The insulated indoor areas are also lined with perforated corrugated metal, behind which an acoustic fleece ensures pleasant room acoustics."
             ]
           }
         ]
       },
-      "berufsschule-rottenburg": {
-        "title": "Vocational School Rottenburg",
-        "subtitle": "New building of the vocational school in Rottenburg with modern classrooms and workshops for contemporary vocational education.",
-        "details": "The design combines the functional requirements of a modern vocational school with architectural quality. Generous window areas provide natural lighting for the classrooms, while the clear building structure enables optimal orientation.",
+      "die-perfekte-schwelle": {
+        "title": "The Perfect Threshold",
+        "subtitle": "Urban district development, Bochum",
+        "period": "Oct 2025 – Feb 2026",
+        "team": "Fritz Merten, Florian Pütz, Johannes Jaeger, Paul Klosowski, Tim Knollenberg",
+        "chairs": "Chair of Landscape Architecture, Chair of Planning Theory, Chair of Urban Design",
         "sections": [
           {
-            "heading": "Site and Context",
+            "heading": "Brief",
             "paragraphs": [
-              "The site lies between the old town and the banks of the Neckar. The new building mediates between the small-scale buildings to the north and the large commercial buildings to the south."
+              "On the BVV site near Bochum’s city centre, new housing was to be created together with a new urban structure that overcomes the fragmentation and isolation of the district. The task was to address existing challenges of the neighbouring districts – in particular access to education, open spaces and public facilities – and to create new connections."
             ]
           },
           {
-            "heading": "Design Concept",
+            "heading": "Concept",
             "paragraphs": [
-              "A central learning hall connects theory and workshop areas. It serves as meeting point, exhibition space and assembly hall at once, making the practical work of the apprentices visible.",
-              "Classrooms are organised in clusters that can be flexibly combined."
+              "“The Perfect Threshold” focuses on linking the city and the Westpark. Developing the park into a liveable and restorative open space is a central part of the design. At the same time, the new district is meant to actively involve its residents and create a lively, mixed place through diverse offerings and new leisure opportunities.",
+              "The residential blocks are deliberately open and loosened up to encourage neighbourly encounters and lively courtyards. The block typology forms the basic structure and uses circulation as a natural way to animate the street space. Courtyards with varying degrees of public and private character create a graduated sequence of spaces and give the district a varied atmosphere."
             ]
           },
           {
-            "heading": "Structure and Materials",
+            "heading": "Promenade and Mobility",
             "paragraphs": [
-              "A reinforced concrete frame with a timber rainscreen facade allows column-free workshops and future conversions. Sawtooth roofs bring even north light into the workshop halls."
+              "A generous promenade acts as the central structuring element, forming a clear urban edge towards the Westpark. It accommodates public uses such as squares and restaurants and connects the district from south to north with the Westpark, where it joins a planned cycle highway, creating a safe and direct bicycle route to Bochum’s city centre.",
+              "A curved street with generous cycle lanes runs along the promenade as the main traffic axis. The design deliberately promotes walking and cycling. Mobility hubs at the district entrances concentrate parking, relieve public space and contribute to a clearer, higher-quality streetscape. They also house restaurants, businesses and administration that keep the space lively."
+            ]
+          },
+          {
+            "heading": "Transition to the Westpark",
+            "paragraphs": [
+              "Particular attention is paid to the direct connection to the Westpark. Fluid transitions between buildings and open space deliberately reduce the threshold between city and nature. Instead of a hard edge, a continuous connection emerges between urban life and the adjacent park."
             ]
           }
         ]
       },
-      "wohnhaus-stuttgart": {
-        "title": "Residential Building Stuttgart",
-        "subtitle": "Multi-family house with sustainable construction methods and communal outdoor spaces in Stuttgart.",
-        "details": "The project focuses on sustainable building with natural materials and optimized energy efficiency. Communal outdoor areas promote social interaction among residents and create quality of life in an urban context.",
+      "freiraum": {
+        "title": "Freiraum",
+        "subtitle": "Residential building, Aachen",
+        "period": "Apr – Aug 2025",
+        "team": "Florian Pütz",
+        "chairs": "Teaching and Research Area Interior Design",
         "sections": [
           {
-            "heading": "Site and Context",
+            "heading": "Brief",
             "paragraphs": [
-              "The vacant lot in Stuttgart-West is characterised by 19th-century perimeter blocks and dense courtyards. The building closes the gap and opens the courtyard to the neighbourhood."
+              "“Freiraum” is a fictional design concept based on the “Archéa” masterplan for the Driescher Höfe in Aachen. The typology of a residential tower and its external form were defined by the masterplan."
             ]
           },
           {
-            "heading": "Design Concept",
+            "heading": "Concept",
             "paragraphs": [
-              "Twelve apartments of different sizes are grouped around an open staircase that works as a meeting space. A shared roof terrace and a garden courtyard complement the private outdoor areas."
+              "The concept of “Freiraum” is based on the principle of stacked living and the deliberate merging of residents, architecture and the urban environment.",
+              "Besides exhibition and presentation areas, the base floors contain publicly usable workspaces that offer room for jointly producing and presenting architecture and art. The generous, extensively glazed ground floor opens up to the city, letting interior and exterior as well as exhibition and public space flow into one another. Architecture and art thus become more accessible and interactive."
             ]
           },
           {
-            "heading": "Structure and Materials",
+            "heading": "Communal Living",
             "paragraphs": [
-              "Solid timber floors on a mineral base, a facade made of recycled bricks and a photovoltaic system on the roof reduce the carbon footprint over the entire life cycle."
+              "The standard floors focus on communal living. Shared loggias and maisonette apartments create additional meeting places and turn the tower into a vertically organised, communally usable living space. Apartment sizes remain largely constant, enabling a diverse community of residents."
             ]
           }
         ]
       },
-      "kulturzentrum-aachen": {
-        "title": "Cultural Center Aachen",
-        "subtitle": "Multifunctional cultural center with event halls, exhibition spaces and meeting rooms.",
-        "details": "The design creates an open, inviting place for cultural diversity. Flexible room concepts enable various usage scenarios from concerts to exhibitions to workshops. The architecture connects with the urban environment.",
-        "sections": [
-          {
-            "heading": "Site and Context",
-            "paragraphs": [
-              "Located at the transition between the city centre and the university district, the cultural center is meant to bring students and citizens together. A new square forms the entrance."
-            ]
-          },
-          {
-            "heading": "Design Concept",
-            "paragraphs": [
-              "A large hall, several studios and a foyer that can open completely to the square make up the programme. The rooms are arranged so that parallel events are possible.",
-              "During the day, the foyer serves as an open place to stay and animates the square even without events."
-            ]
-          },
-          {
-            "heading": "Structure and Materials",
-            "paragraphs": [
-              "Exposed concrete, oak and textile acoustic elements create a robust yet warm atmosphere."
-            ]
-          }
-        ]
+      "freier-entwurf": {
+        "title": "Independent Design Project"
       },
-      "bibliothek-karlsruhe": {
-        "title": "City Library Karlsruhe",
-        "subtitle": "Modern city library as a public learning and meeting place with digital and analog media offerings.",
-        "details": "The concept combines traditional library functions with contemporary requirements for learning spaces and digital infrastructure. Quiet reading areas and collaborative work zones create a diverse range of spaces for all user groups.",
-        "sections": [
-          {
-            "heading": "Site and Context",
-            "paragraphs": [
-              "The library is located on one of the main axes of Karlsruhe's fan-shaped city layout. The building adopts the eaves heights of its surroundings and marks the corner with a recessed entrance."
-            ]
-          },
-          {
-            "heading": "Design Concept",
-            "paragraphs": [
-              "From the lively ground floor with café and event space, the route leads upwards into increasingly quiet areas. A continuous void connects the levels visually.",
-              "Group rooms, media labs and silent reading areas offer different working atmospheres."
-            ]
-          },
-          {
-            "heading": "Structure and Materials",
-            "paragraphs": [
-              "A facade of vertical ceramic fins filters daylight and protects the collection from direct sunlight."
-            ]
-          }
-        ]
-      },
-      "museum-koeln": {
-        "title": "Museum of Contemporary Art Cologne",
-        "subtitle": "Museum building for contemporary art with flexible exhibition spaces and studio area.",
-        "details": "The museum's architecture focuses on neutral, adaptable exhibition spaces that give the artworks room to unfold. Natural light is deliberately used for presentation. An integrated studio area enables artist residency programs.",
-        "sections": [
-          {
-            "heading": "Site and Context",
-            "paragraphs": [
-              "The museum stands on the banks of the Rhine, next to historic warehouses. The design adopts their scale and rhythm and reinterprets them."
-            ]
-          },
-          {
-            "heading": "Design Concept",
-            "paragraphs": [
-              "A sequence of differently proportioned exhibition rooms allows changing presentations, from small-format works to large installations.",
-              "Studios for artists in residence are visibly placed on the ground floor, making the creation of art tangible."
-            ]
-          },
-          {
-            "heading": "Structure and Materials",
-            "paragraphs": [
-              "Skylights with light-directing elements bring controlled daylight into the galleries. Walls of slurried masonry form a calm backdrop for the art."
-            ]
-          }
-        ]
+      "holzbau": {
+        "title": "Timber Construction"
       }
     }
   },
@@ -202,22 +156,15 @@
         "period": "Sep. 2026 – Oct. 2026",
         "location": "Zurich, CH",
         "title": "EHRL BIELICKY architects GmbH",
-        "subtitle": "Internship (5 weeks)",
-        "description": "Involvement in the detailed design phase of a renovation project in Appenzell, experience in on-site coordination and communication with contractors."
+        "subtitle": "Internship",
+        "description": "Involvement in various work stages (construction documentation, building permit planning, design development) in conversion and renovation projects, as well as in a competition for a new building."
       },
       "carpentry": {
-        "period": "Sep. 2025 – Mar. 2026",
+        "period": "Sep. 2025 and Mar. 2026",
         "location": "Düsseldorf",
         "title": "Schreinerei Jürgensen und Hillesheim GmbH",
-        "subtitle": "Carpentry internship (8 weeks)",
+        "subtitle": "Construction site internship (8 weeks)",
         "description": "Internship on a construction site with responsibilities in installation, planning and construction."
-      },
-      "schoolInternship": {
-        "period": "Jun. 2022",
-        "location": "Düsseldorf",
-        "title": "Schreinerei Jürgensen und Hillesheim GmbH",
-        "subtitle": "School internship (2 weeks)",
-        "description": "Gained experience in customer interaction and the construction of timber joints."
       },
       "studentCouncil": {
         "period": "Oct. 2025 – today",
@@ -239,31 +186,20 @@
         "items": {
           "german": "German – native language",
           "english": "English – fluent, spoken and written",
-          "latin": "Latin – Latinum (Advanced Latin Certificate)",
-          "spanish": "Spanish – basic proficiency from school"
+          "spanish": "Spanish – basic proficiency from school",
+          "latin": "Latin – Latinum (Advanced Latin Certificate)"
         }
       },
       "cad": {
         "title": "CAD",
-        "level": "Advanced proficiency",
         "items": {
+          "archicad": "ArchiCAD",
           "autocad": "AutoCAD",
-          "rayon": "Rayon.Design",
-          "archicad": "ArchiCAD"
-        }
-      },
-      "office": {
-        "title": "MS Office",
-        "level": "Advanced proficiency",
-        "items": {
-          "word": "Word",
-          "excel": "Excel",
-          "powerpoint": "PowerPoint"
+          "rayon": "Rayon.Design"
         }
       },
       "adobe": {
         "title": "Adobe CC",
-        "level": "Basic proficiency",
         "items": {
           "indesign": "InDesign",
           "photoshop": "Photoshop",
