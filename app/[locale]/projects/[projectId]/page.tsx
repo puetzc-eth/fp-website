@@ -1,9 +1,9 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import ProjectGallery from '@/components/ProjectGallery';
 import ProjectImage from '@/components/ProjectImage';
 import { routing } from '@/i18n/routing';
 import { getProject, projects } from '@/lib/projects';
@@ -109,18 +109,16 @@ export default async function ProjectDetailPage({
         {project.gallery.length > 0 && (
           <section className="project-gallery" aria-label={t('gallery')}>
             <h2>{t('gallery')}</h2>
-            <div className="project-gallery-grid">
-              {project.gallery.map((photo, i) => (
-                <Image
-                  key={photo.src}
-                  src={photo.src}
-                  alt={`${title} – ${i + 1}`}
-                  width={photo.width}
-                  height={photo.height}
-                  sizes="(max-width: 768px) 100vw, 450px"
-                />
-              ))}
-            </div>
+            <ProjectGallery
+              photos={project.gallery}
+              title={title}
+              labels={{
+                open: t('openImage'),
+                close: t('close'),
+                previous: t('previous'),
+                next: t('next')
+              }}
+            />
           </section>
         )}
       </article>

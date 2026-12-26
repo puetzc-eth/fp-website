@@ -28,10 +28,11 @@ export default function ProjectsPage({ params }: PageProps<'/[locale]/projects'>
               <article key={project.id} className="project-row">
                 <Link href={href} className="project-row-image" tabIndex={-1} aria-hidden>
                   <ProjectImage
-                    src={project.cover}
+                    src={project.thumbnail}
                     alt={title}
                     placeholder={title}
                     sizes="(max-width: 768px) 100vw, 40vw"
+                    fit={project.thumbnailFit}
                   />
                 </Link>
 

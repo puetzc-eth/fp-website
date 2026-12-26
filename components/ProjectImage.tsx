@@ -7,13 +7,14 @@ type Props = {
   sizes: string;
   className?: string;
   priority?: boolean;
+  fit?: 'cover' | 'contain';
 };
 
-export default function ProjectImage({ src, alt, placeholder, sizes, className, priority }: Props) {
+export default function ProjectImage({ src, alt, placeholder, sizes, className, priority, fit = 'cover' }: Props) {
   return (
-    <div className={`project-image-frame ${className ?? ''}`}>
+    <div className={`project-image-frame ${fit === 'contain' ? 'is-contain' : ''} ${className ?? ''}`}>
       {src ? (
-        <Image src={src} alt={alt} fill sizes={sizes} priority={priority} style={{ objectFit: 'cover' }} />
+        <Image src={src} alt={alt} fill sizes={sizes} priority={priority} style={{ objectFit: fit }} />
       ) : (
         <div className="project-placeholder">{placeholder}</div>
       )}
